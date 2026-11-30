@@ -105,7 +105,7 @@ else
 fi
 
 ACTUAL=$(mise current 2>/dev/null || true)
-for pair in node:lts go:1.27.3 python:3.14 rust:stable java:21; do
+for pair in node:lts go:1.27.4 python:3.14 rust:stable java:21; do
   tool="${pair%%:*}"
   ver="${pair##*:}"
   actual_line=$(echo "$ACTUAL" | grep "^$tool " || true)
