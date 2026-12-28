@@ -2,7 +2,7 @@
 
 # === Aliases ===
 
-command -v noko-vsc >/dev/null 2>&1 && alias nv="noko-vsc"
+alias nv="noko-vsc"
 
 # Use zoxide instead of cd
 command -v zoxide >/dev/null 2>&1 && alias cd="z"
